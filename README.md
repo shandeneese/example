@@ -1,15 +1,15 @@
-import java.util.Scanner;
+ Scanner sc = new Scanner(System.in);
 
-public class Cafeteria {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        // Menu (parallel arrays)
-        String[] menu = {"Hotdog", "Siomai", "Burger", "Fries"};
-        int[] price = {25, 10, 50, 30};
+        // Expanded menu (parallel arrays)
+        String[] menu = {
+            "Hotdog", "Siomai", "Burger", "Fries", 
+            "Softdrinks", "Iced Tea", "Juice", 
+            "Donut", "Ice Cream"
+        };
+        int[] price = {25, 10, 50, 30, 20, 25, 30, 15, 40};
 
         // Purchased items
-        String[] purchased = new String[50];
+        String[] purchased = new String[100];
         int purchaseCount = 0;
 
         boolean ordering = true; // while loop condition
@@ -96,4 +96,3 @@ public class Cafeteria {
 
         System.out.println("=========== THANK YOU! ===========");
     }
-}
